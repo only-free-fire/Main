@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quy Tắc & Điều Lệ Quân Đoàn</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 20px 10px;
+        }
+        
+        /* Thu nhỏ khung chứa xuống 680px để giao diện gọn gàng, vừa mắt */
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #1e293b;
+            padding: 25px 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #334155;
+        }
+
+        h1 {
+            text-align: center;
+            color: #38bdf8;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-size: 20px;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 12px;
+        }
+
+        h2 {
+            color: #f1f5f9;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 15px;
+            border-left: 3px solid #38bdf8;
+            padding-left: 10px;
+            background: #0f172a;
+            padding-top: 6px;
+            padding-bottom: 6px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        p, li {
+            font-size: 13.5px;
+            color: #cbd5e1;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        strong {
+            color: #38bdf8;
+        }
+
+        /* Khung cuộn ngang cho bảng */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 1px solid #334155;
+        }
+
+        table {
+            width: 100%;
+            min-width: 520px; /* Đảm bảo không dẹt trên mobile */
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #334155;
+            white-space: nowrap;
+        }
+
+        td:last-child {
+            white-space: normal;
+        }
+
+        th {
+            background-color: #0f172a;
+            color: #38bdf8;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #26354a;
+        }
+
+        .highlight {
+            color: #f43f5e;
+            font-weight: bold;
+        }
+
+        /* Phần BQT & Nút bấm */
+        .admin-section {
+            margin-top: 30px;
+            border-top: 2px dashed #334155;
+            padding-top: 20px;
+        }
+
+        .box-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #fbbf24;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .box-desc {
+            font-size: 12.5px;
+            color: #94a3b8;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .btn-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .btn-admin {
+            display: inline-block;
+            text-align: center;
+            background: #0f172a;
+            color: #e2e8f0;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12.5px;
+            font-weight: 500;
+            border: 1px solid #38bdf8;
+            transition: all 0.2s ease;
+        }
+
+        .btn-admin:hover {
+            background: #38bdf8;
+            color: #0f172a;
+            box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+        }
+
+        .btn-box2 {
+            border-color: #a855f7;
+        }
+
+        .btn-box2:hover {
+            background: #a855f7;
+            color: #fff;
+            box-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Bộ Quy Tắc & Điều Lệ Quân Đoàn</h1>
+
+    <h2>1. Quy Tắc Ứng Xử Chung</h2>
+    <ul>
+        <li><strong>Tôn trọng tập thể:</strong> Nghiêm cấm mọi hành vi toxic cá nhân hoặc lôi kéo nhóm toxic gây mất đoàn kết.</li>
+        <li><strong>Văn hóa giao tiếp:</strong> Được phép nói tục ở mức độ vui vẻ, nhưng phải <strong>tự giác biết điểm dừng</strong>.</li>
+        <li><strong>Hòa nhã:</strong> Tuyệt đối không gây gổ, tranh chấp hay xúc phạm lẫn nhau.</li>
+    </ul>
+
+    <h2>2. Quy Định Solo Nội Bộ</h2>
+    <ul>
+        <li><strong>Chấp nhận kết quả:</strong> Thắng hay thua đều phải giữ tinh thần fair-play và vui vẻ chấp nhận.</li>
+        <li><strong>Minh bạch thể lệ:</strong> Thống nhất rõ luật trước khi đánh, <strong>không tự ý bổ sung luật</strong> giữa hay sau trận.</li>
+        <li><strong>Không viện lý do:</strong> Đã vào trận là chấp nhận tình trạng thiết bị và mọi sự cố kỹ thuật khách quan phát sinh.</li>
+    </ul>
+
+    <h2>3. Lịch Hẹn & Đăng Ký Solo</h2>
+    <ul>
+        <li><strong>Báo trước 1 ngày:</strong> Kèo solo/giao lưu cần thông báo trước ít nhất 1 ngày để thành viên chủ động sắp xếp thời gian rảnh.</li>
+        <li><strong>Chủ động thời gian:</strong> Thành viên chuyên Solo cập nhật khung giờ rảnh cho BQT để dễ xếp lịch.</li>
+    </ul>
+
+    <h2>4. Giao Lưu Liên Quân Đoàn</h2>
+    <ul>
+        <li><strong>Đại diện hình ảnh:</strong> Thi đấu văn minh, lịch sự và tuân thủ tuyệt đối sự phân công của BQT.</li>
+        <li><strong>Thống nhất thể lệ:</strong> Đại diện 2 bên chốt rõ luật, bản đồ và chế độ trước khi thi đấu.</li>
+    </ul>
+
+    <h2>5. Chỉ Tiêu Điểm Số (Hàng Tuần)</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Đối tượng</th>
+                    <th>Điểm QĐC</th>
+                    <th>Điểm QĐ</th>
+                    <th>Yêu cầu bổ sung</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Ít thời gian</strong></td>
+                    <td>Tối thiểu <strong>60</strong></td>
+                    <td>Tối thiểu <strong>2.000</strong></td>
+                    <td>Duy trì đều đặn hàng tuần.</td>
+                </tr>
+                <tr>
+                    <td><strong>Hạn chế thiết bị</strong></td>
+                    <td>Miễn cày</td>
+                    <td>Tối thiểu <strong>2.500</strong></td>
+                    <td>Bù đắp bằng điểm quân đoàn.</td>
+                </tr>
+                <tr>
+                    <td><strong>Chuyên Solo</strong></td>
+                    <td>Miễn cày</td>
+                    <td>Tối thiểu <strong>700</strong></td>
+                    <td><span class="highlight">Sẵn sàng có mặt</span> khi có kèo solo/giao lưu.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- PHẦN LIÊN HỆ BQT -->
+    <div class="admin-section">
+        
+        <!-- BOX 1 -->
+        <div class="box-title" style="color: #38bdf8;">👑 BAN QUẢN TRỊ BOX 1</div>
+        <div class="btn-grid">
+            <a href="https://www.facebook.com/share/1J7YN3ARN9/" target="_blank" class="btn-admin">Khánh Huyền (Quyền Chủ QĐ)</a>
+            <a href="https://www.facebook.com/share/1FXjGGXxWP/" target="_blank" class="btn-admin">Thanh Huyền (Kì Cựu)</a>
+            <a href="https://www.facebook.com/share/1Em8Y5pT6M/" target="_blank" class="btn-admin">Hữu Tài (Kì Cựu)</a>
+            <a href="https://www.facebook.com/share/1B7mu4t2GL/" target="_blank" class="btn-admin">Khang (Kì Cựu Quản Lý)</a>
+        </div>
+
+        <!-- BOX 2 -->
+        <div class="box-title" style="color: #c084fc;">⚡ BAN QUẢN TRỊ NHÁNH 2 (BOX 2)</div>
+        <div class="box-desc">
+            📌 <i><strong>Lưu ý:</strong> Nhánh 2 áp dụng luật riêng của bên đó. Nếu bạn ít cày, thoải mái, "sao cũng được" thì có thể tham gia Nhánh 2.</i>
+        </div>
+        <div class="btn-grid">
+            <a href="https://www.facebook.com/share/1EttYnCKYu/" target="_blank" class="btn-admin btn-box2">Bảo Anh</a>
+            <a href="https://www.facebook.com/share/19VnibcPEh/" target="_blank" class="btn-admin btn-box2">Việt Trần</a>
+            <a href="https://www.facebook.com/share/1EkaijwHBu/" target="_blank" class="btn-admin btn-box2">Quốc Trị</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
